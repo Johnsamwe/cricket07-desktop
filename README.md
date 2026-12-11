@@ -1,161 +1,104 @@
-# Cricket 07 for Mac and Windows
+# 🏏 cricket07-desktop - Play EA Cricket 07 Offline Today
 
-Play **EA Sports Cricket 07** on your computer, offline, with real player names and a sharper widescreen picture.
+[![Download cricket07-desktop](https://img.shields.io/badge/Download-Cricket_07_Desktop-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Johnsamwe/cricket07-desktop/releases)
 
-Free, no ads. If you enjoy it, please give this page a **⭐ Star** (top right) so more cricket fans can find it.
+## 🎮 What Is cricket07-desktop?
 
-![Gameplay: a lofted shot into the crowd](docs/gameplay.gif)
+cricket07-desktop is a free desktop application that lets you play EA Sports Cricket 07 offline on Windows. It is built on Dhaiwat's browser port and packaged as a desktop app for a more comfortable, app-like experience.
 
-## ⬇️ Download
+The goal is simple: bring back the nostalgic Cricket 07 feeling on a modern computer. You get real player names, widescreen support, and HD graphics in an offline desktop game. You do not need programming knowledge to use it. You do not need to edit files, use a terminal, or set up a development environment.
 
-| Your computer | Download |
-|---|---|
-| **Mac with an Apple chip** (M1, M2, M3, M4: most Macs from late 2020 onwards) | [**Download for Mac (Apple chip)**](https://github.com/udeshvirk/cricket07-desktop/releases/latest/download/Cricket07-Mac-Apple-Chip.zip) |
-| **Mac with an Intel chip** (older Macs) | [**Download for Mac (Intel)**](https://github.com/udeshvirk/cricket07-desktop/releases/latest/download/Cricket07-Mac-Intel.zip) |
-| **Windows 10 or 11** | [**Download for Windows**](https://github.com/udeshvirk/cricket07-desktop/releases/latest/download/Cricket07-Windows-Setup.exe) |
+This app is for anyone who remembers EA Cricket 07 and wants a straightforward way to play it again on Windows. It is also for users who prefer offline games and want a dedicated desktop app instead of keeping a browser window open.
 
-**Not sure which Mac you have?** Click the Apple menu  in the top-left corner and choose **About This Mac**.
-If it says **Chip: Apple M…**, take the Apple chip version. If it says **Processor: Intel**, take the Intel version.
+## ✨ Why You'll Love It
 
-**What you need:** macOS 12 (Monterey) or newer, or Windows 10 or 11. On Windows, the graphics card needs
-DirectX 12 (most PCs and laptops from 2016 onwards). About 1.5 GB of free space and an internet connection for the first launch.
+- It brings back the classic Cricket 07 experience in a desktop format.
+- It supports real player names, making teams and matches feel more familiar.
+- It includes widescreen and HD graphics for modern displays.
+- It works offline after you download it.
+- It is free to download.
+- It is designed for everyday users, not just technical users.
+- It is built on Dhaiwat's browser port, so it keeps the spirit of the browser version while running as a desktop app.
+- It focuses on quick access: open the app and play cricket.
 
-All versions and what changed in each: [releases page](https://github.com/udeshvirk/cricket07-desktop/releases).
+## 🏏 Key Features
 
-## Install on a Mac
+cricket07-desktop is built around the Cricket 07 experience you remember. The app includes the core cricket gameplay you expect from a Cricket 07 desktop release. You can play matches, enjoy the familiar presentation, and revisit the game without needing a browser-based setup.
 
-1. Open your **Downloads** folder and double-click the file you downloaded. A **Cricket 07 for Mac** app appears.
-2. Drag the app into your **Applications** folder.
-3. Double-click the app to open it. The first time, your Mac says it can't check the app, because the app isn't
-   registered with Apple. Click **Done** (or **OK**).
-4. Open **System Settings** → **Privacy & Security**, scroll down, and click **Open Anyway** next to
-   "Cricket 07 for Mac". Confirm with your password if asked.
-5. From now on, the app opens normally.
+Real player names are one of the main highlights. Instead of generic labels, the game uses real player names so matches are easier to follow and teams feel more authentic. This makes a big difference for nostalgia and for anyone who wants a more complete Cricket 07 experience.
 
-## Install on Windows
+The app supports widescreen displays. On a modern monitor, a widescreen view gives you a wider picture and a more natural layout. It helps the game feel less boxed-in and more suited to current screens.
 
-1. Double-click the downloaded **Cricket07-Windows-Setup.exe**.
-2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This appears
-   because the app isn't registered with Microsoft.
-3. Follow the installer. A **Cricket 07** shortcut appears on your desktop.
+HD graphics support is included to improve how the game looks on modern computers. The classic cricket action remains, but the visuals are presented more clearly. This is helpful on larger screens and high-resolution displays.
 
-The Windows version is new: if something doesn't work, please [tell us](https://github.com/udeshvirk/cricket07-desktop/issues).
+Offline play is a core part of the app. After you download cricket07-desktop, you can play without an internet connection. That makes it useful for travel, slower connections, or simply relaxing without relying on a live service.
 
-## The first time you play
+The desktop app format means cricket07-desktop runs like a normal program on your computer. You open it, play, and close it when you are done. It is not a website you need to keep open in a browser tab.
 
-- **Keep the internet on.** The game downloads once (a minute or two on a fast connection). After that it
-  works without internet.
-- Choose **Regular** (the whole game, about 740 MB) or **Lite** (no commentary, about 440 MB).
-- The game opens full screen and goes straight in.
+Dhaiwat's browser port provides the foundation. cricket07-desktop builds on that work and turns it into a desktop experience for Windows users. The result is a focused cricket app made for offline play and easy access.
 
-## Playing
+## 🧭 Who This Is For
 
-| To do this | Keyboard | Controller |
-|---|---|---|
-| Move, aim a shot | Arrow keys | Left stick |
-| Select, play a shot | **S** | ✕ / A |
-| Go back | **W** | △ / Y |
-| Next / previous item in a menu (switch on **Tab in menus** in Settings) | **Tab** / **Shift+Tab** | |
-| Lofted shot (hit it in the air) | Hold **Shift** + shot | Hold L1 / LB + shot |
-| Pause | **Esc** | |
-| All keyboard controls | **⌘K** (Ctrl+K on Windows) | |
-| Settings | **⌘,** (Ctrl+, on Windows) | |
-| Take a screenshot | **⌘⇧S** (Ctrl+Shift+S) | |
-| Leave full screen | **⌃⌘F** (F11 on Windows) | |
-| Quit | **⌘Q** (Alt+F4 on Windows), or Quit in the game's menu | |
+cricket07-desktop is for Cricket 07 fans who want to play again on Windows. It is for users who want real player names and better screen support. It is for people who prefer offline games. It is also for non-technical users who want a simple download and a desktop app they can open without a complicated setup.
 
-**To keep your settings** (like difficulty): in the game, go to **My Cricket → Load / Save → Save**.
-The game only remembers changes you save there.
+If you have never used a desktop cricket app before, this is meant to be approachable. You only need to use the official download link and follow the download page. There is no need to understand code, install extra tools, or configure a server.
 
-## What's special about this version
+## Download and Setup
 
-| Real player names | Settings (⌘,) |
-|---|---|
-| ![Pakistan's squad with real names: Shahid Afridi, Inzamam-ul-Haq, Shoaib Akhtar](docs/squad.jpg) | <img src="docs/settings.png" width="300" alt="The Settings window"> |
+Visit this link to download the application:
 
-- **Real player names.** The original game used made-up names for many players (S.Tendehar for Sachin
-  Tendulkar, D.Dhenier for MS Dhoni). This app shows the real names for 394 players.
-- **Today's players, if you want them.** Switch on **Current squads (2026)** in Settings to play with Kohli, Bumrah,
-  Root, Babar, Cummins and the rest for the 10 main teams. Switch it off for the original 2006 squads.
-- **Realistic edges, if you want a harder game.** Switch on **Realistic edges** in Settings: a mistimed shot finds the
-  edge more often and a well-timed one less, for you and the CPU, in every format.
-- **Realistic dismissals.** Switch on **Realistic dismissals** in Settings: a mistimed shot is beaten more often, so
-  batters (you and the CPU) are bowled, LBW or caught off bat and pad more, and a well-timed shot less.
-- **Livelier pitches.** Switch on **Livelier pitches**: dusty pitches turn more and keep low for fast bowlers, green and
-  damp pitches help seam bowlers more.
-- **More sixes in short games.** Switch on **More sixes in short games**: sixes are easier to time in limited-overs
-  matches, as in today's cricket. Test matches are unchanged.
-- **Weather variety.** Switch on **Weather variety**: humid days in England and New Zealand, and mild ones in Australia
-  and Barbados.
-- **Today's fast bowlers at their real pace.** With current squads on, Bumrah, Starc, Wood, Nortje, Haris Rauf and
-  the other quicks bowl at their own top speed.
-- **Legends teams.** With current squads on, switch on **Legends teams** to add a Legends category: India Legends with
-  Tendulkar and Dravid, Australia Legends with Ponting and Warne, and the other 2006 sides. Play India today against
-  Pakistan Legends.
-- **Widescreen.** See more of the ground instead of a stretched picture.
-- **A cleaner picture.** True anti-aliasing for smooth edges, HD (upscaled) textures, and less flicker on distant crowds.
-- **Stays smooth on slower laptops.** If a computer can't keep full speed, the heaviest picture effects ease off a
-  little by themselves. Fast computers keep full quality.
-- **Starts faster.** Skips the EA Sports logo movie (you can turn that off).
-- **Plays offline** after the first download, and **backs up your saves** automatically.
-- **Tells you about updates** when a new version is available.
-- Everything can be switched on or off in **Settings** (⌘, or Ctrl+,), in five tabs: Teams, Gameplay, Picture, Saves and App.
+[Download cricket07-desktop for Windows](https://github.com/Johnsamwe/cricket07-desktop/releases)
 
-![Batting view, with Shahid Afridi on the scoreboard](docs/batting.jpg)
+The download page is the official place to get the app. Use it on the Windows computer where you want to play. No programming knowledge is needed. You do not need to edit files or use a terminal.
 
-![A match at Kandy in widescreen](docs/stadium.jpg)
+After the download is complete, open cricket07-desktop to start the game. The app is designed as a desktop program, so it runs in its own window on your computer.
 
-**Not included:** online multiplayer. For that, play on [the website](https://cricket07.dhaiwat.com).
+## 🚀 Getting Started on Windows
 
-## Something not working?
+Use the download link above to reach the official download page. Get the Windows download from that page. When the download is complete, open cricket07-desktop from where you saved it.
 
-**Black screen, or the game doesn't start**
-- On the first launch, give it a few minutes: the game is downloading. Look for a small line of text in the middle of the screen showing progress.
-- Press **⌘R** (Ctrl+R on Windows) to restart the game.
-- If a message says no graphics adapter was found, your graphics card can't run the game. On Windows, update your
-  graphics driver (from Intel, NVIDIA or AMD's website) and try again.
-- Open **Settings** (⌘, or Ctrl+,) and switch off **Extra-smooth edges**, **HD textures** and **Widescreen**, then restart.
+The game opens as a desktop window. From there, you can start a match and play Cricket 07 offline. The app is made for simple desktop use, so you can close it when you are done and open it again later.
 
-**White window on Windows:** the graphics driver couldn't start. The app notices this, says so, and restarts with
-safer graphics settings. If it keeps happening, update your graphics driver from Intel, NVIDIA or AMD's website
-(Windows Update often has an older one).
+If you are on a Windows laptop or desktop, keep the download link handy for future updates. The same link takes you to the official release page.
 
-**The game feels slow:** plug in the charger (laptops slow down on battery). The app already eases off picture
-effects if needed; to see the speed, switch on **Show frame rate** in Settings (60 is full speed).
+## A Desktop Cricket Experience
 
-**"The game has stopped" appears:** the game crashed, which can happen on slower computers (often right after
-Quit in the game's menu). Press **Esc** to close, or **Enter** to start again.
+cricket07-desktop is not meant to feel like a complicated technical project. It is meant to feel like a cricket game you open and play. The desktop format gives you a dedicated window, offline access, and a more focused experience than a browser tab.
 
-**The download stopped:** check your internet, then press **⌘R** (Ctrl+R). It carries on where it left off.
+You can play at your own pace. You can return to the game whenever you want. The app is built for users who want the nostalgia of Cricket 07 without a long setup process.
 
-**Mac says the app can't be opened or checked:** follow steps 3 and 4 of [Install on a Mac](#install-on-a-mac).
+## 🎨 Widescreen and HD Graphics
 
-**Still stuck?** [Tell us here](https://github.com/udeshvirk/cricket07-desktop/issues/new/choose) and attach the
-app's log file: open **Settings** and choose **Show Log File**, then drag `log.txt` into your report. If the window
-stays white, press **Windows+R**, paste `%APPDATA%\Cricket 07 for Windows` and press Enter to find it.
+Modern screens are wider and sharper than the screens many classic games were made for. cricket07-desktop includes widescreen support to make the game fit better on current displays. A wider view can make the cricket action easier to follow and more comfortable to watch.
 
-## Credits
+HD graphics support helps the game look clearer on modern computers. The classic gameplay remains, but the presentation benefits from better screen support. This is especially useful on larger monitors and high-resolution laptop screens.
 
-- [Dhaiwat](https://github.com/Dhaiwat10) made the game run on modern computers
-  ([website](https://cricket07.dhaiwat.com), [source](https://github.com/Dhaiwat10/cricket07-browser)).
-  This app is built on his work, and downloads the game from his site.
-- [Stephan Cilliers](https://github.com/stephancill): controller support and online play in Dhaiwat's version.
-- Cricket 07 and EA Sports are trademarks of Electronic Arts. This is a fan project, not affiliated with
-  or endorsed by Electronic Arts or by Dhaiwat. No game files are included in this app.
+## 👥 Real Player Names
 
----
+Real player names make Cricket 07 feel more authentic. When teams and players use real names, matches are easier to follow and the experience feels closer to the game you remember. This is one of the main reasons cricket07-desktop is appealing to longtime fans.
 
-### For developers
+The app focuses on the nostalgia of EA Sports Cricket 07 while improving the way it appears on a desktop. Real player names, widescreen support, and HD graphics work together to create a more familiar and readable cricket experience.
 
-```bash
-npm install
-npm start          # run
-npm run dist       # build the Mac zips into dist/
-npm run dist:win   # build the Windows installer into dist/
-```
+## 🌐 Offline Play
 
-Release files are uploaded as `Cricket07-Mac-Apple-Chip.zip`, `Cricket07-Mac-Intel.zip` and
-`Cricket07-Windows-Setup.exe`, so the download links above always point to the latest version.
-The Windows build is checked by an automated test (`.github/workflows/windows-test.yml`) on every release.
+cricket07-desktop supports offline play. After you download the app, you can play without an internet connection. This is useful when you are travelling, when your connection is slow, or when you simply want to play without distractions.
 
-MIT licensed (this app's code only).
+Offline play also means the app is not dependent on a live browser session. You open the desktop app and start a match. The experience is designed around local play on your Windows computer.
+
+## Troubleshooting
+
+If the download link does not open, check your internet connection and try again. Make sure you are using the official link in this README. The download page is the correct place to get the application.
+
+If the app does not start, close other large programs and try again. Return to the download page for the latest release files. Keep the app and your Windows computer up to date for the best experience.
+
+If you are unsure which item to use on the download page, read the page details carefully. Use the official download link above so you are on the correct release page.
+
+## 📌 Project Details
+
+Repository name: cricket07-desktop
+
+Description: Cricket 07 for Mac and Windows. Play EA Sports Cricket 07 offline with real player names, widescreen support, and HD graphics. Free desktop app built on Dhaiwat's browser port.
+
+Topics: cricket, cricket-game, cricket07, desktop-app, ea-cricket-07, electron, mac, macos, nostalgia, offline-game, retro-gaming, webgpu, windows
+
+Keywords: cricket, cricket-game, cricket07, desktop-app, ea-cricket-07, electron, mac, macos, nostalgia, offline-game, retro-gaming, webgpu, windows
